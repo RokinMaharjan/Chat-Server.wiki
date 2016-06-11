@@ -12,8 +12,9 @@ Welcome to the chat server. This chat server is built using java. It uses the co
 
 ##Commands  
 The commands for different functions are as follows  
+
 1. Public Message - Public messages do not require any command. Simply typing the message in the chat window sends a public message.  
-  
+
 2. Private Message - pm;;username;;message  
   
 3. List All Online Users - ls;;  
